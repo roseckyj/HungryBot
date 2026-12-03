@@ -17,14 +17,14 @@ export const allPubs: PubDescriptor[] = [
         icon: '🌮',
     },
     {
-        type: 'menicka',
-        id: 2752, // U Dřeváka,
+        type: 'lepsimenu',
+        id: 'u-drevaka',
         color: 0x7c1c14,
         icon: '🍔',
     },
     {
-        type: 'menicka',
-        id: 6695, // U Karla,
+        type: 'lepsimenu',
+        id: 'u-karla',
         color: 0xffffff,
         icon: '🍗',
     },
